@@ -1,5 +1,5 @@
-From MetaCoq.Quotation.ToTemplate Require Import Stdlib.Init.
-From MetaCoq.Utils Require Import MCOption MCRelations.
+From MetaRocq.Quotation.ToTemplate Require Import Stdlib.Init.
+From MetaRocq.Utils Require Import MROption MRRelations.
 
 #[local] Hint Extern 0 => reflexivity : typeclass_instances.
 
