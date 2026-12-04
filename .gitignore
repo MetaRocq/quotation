@@ -1,0 +1,23 @@
+# dune
+_build/
+*.install
+
+# Rocq files compiled outside of dune, e.g. by an editor
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+.lia.cache
+.nia.cache
+
+# Local opam switch and editor settings
+_opam/
+.vscode/settings.json
+.DS_Store
+*~
+
+# Nix
+result
+result-*
+action.json

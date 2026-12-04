@@ -1,0 +1,10 @@
+# Keep the GitHub Actions of the Nix CI up to date
+
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    labels:
+      - "dependencies"
