@@ -18,6 +18,8 @@
   ## MetaRocq's main branch: update it when that one changes.
   bundles."rocq-dev" = {
     rocqPackages.rocq-core.override.version = "master";
+    ## Stdlib master depends on micromega-plugin master
+    rocqPackages.micromega-plugin.override.version = "master";
     rocqPackages.stdlib.override.version = "master";
     coqPackages.equations.override.version = "main";
     coqPackages.ExtLib.override.version = "master";
